@@ -63,11 +63,11 @@
         "end_price_mean": 26.54
     },
     "BSR": {
-        "annual_rate_percent": 17.04,
+        "annual_rate_percent": 16.32,
         "start_quarter": "2021Q4",
-        "start_price_mean": 12.63,
+        "start_price_mean": 12.78,
         "end_quarter": "2026Q4",
-        "end_price_mean": 26.95
+        "end_price_mean": 26.37
     },
     "BVH": {
         "annual_rate_percent": 5.91,
@@ -147,11 +147,11 @@
         "end_price_mean": 15.88
     },
     "DCM": {
-        "annual_rate_percent": 3.51,
+        "annual_rate_percent": 3.15,
         "start_quarter": "2021Q4",
-        "start_price_mean": 27.37,
+        "start_price_mean": 27.48,
         "end_quarter": "2026Q4",
-        "end_price_mean": 32.31
+        "end_price_mean": 31.88
     },
     "DGW": {
         "annual_rate_percent": -3.04,
@@ -231,11 +231,11 @@
         "end_price_mean": 52.62
     },
     "FRT": {
-        "annual_rate_percent": 33.26,
+        "annual_rate_percent": 31.45,
         "start_quarter": "2021Q4",
-        "start_price_mean": 36.89,
+        "start_price_mean": 39.84,
         "end_quarter": "2026Q4",
-        "end_price_mean": 147.07
+        "end_price_mean": 147.81
     },
     "FTS": {
         "annual_rate_percent": -5.11,
@@ -245,11 +245,11 @@
         "end_price_mean": 18.53
     },
     "GAS": {
-        "annual_rate_percent": 3.66,
+        "annual_rate_percent": 3.61,
         "start_quarter": "2021Q4",
-        "start_price_mean": 63.2,
+        "start_price_mean": 62.98,
         "end_quarter": "2026Q4",
-        "end_price_mean": 75.13
+        "end_price_mean": 74.65
     },
     "GEE": {
         "annual_rate_percent": 37.39,
@@ -266,11 +266,11 @@
         "end_price_mean": 21.59
     },
     "GMD": {
-        "annual_rate_percent": 18.07,
+        "annual_rate_percent": 18.17,
         "start_quarter": "2021Q4",
-        "start_price_mean": 23.53,
+        "start_price_mean": 23.34,
         "end_quarter": "2026Q4",
-        "end_price_mean": 52.38
+        "end_price_mean": 51.97
     },
     "GVR": {
         "annual_rate_percent": -3.1,
@@ -322,11 +322,11 @@
         "end_price_mean": 9.27
     },
     "HPG": {
-        "annual_rate_percent": -2.9,
+        "annual_rate_percent": -2.87,
         "start_quarter": "2021Q4",
-        "start_price_mean": 23.79,
+        "start_price_mean": 23.65,
         "end_quarter": "2026Q4",
-        "end_price_mean": 20.65
+        "end_price_mean": 20.57
     },
     "HSG": {
         "annual_rate_percent": -13.62,
@@ -427,9 +427,9 @@
         "end_price_mean": 135.19
     },
     "MSB": {
-        "annual_rate_percent": 8.06,
+        "annual_rate_percent": 7.52,
         "start_quarter": "2021Q4",
-        "start_price_mean": 10.79,
+        "start_price_mean": 11.07,
         "end_quarter": "2026Q4",
         "end_price_mean": 15.67
     },
@@ -525,11 +525,11 @@
         "end_price_mean": 16.49
     },
     "PDR": {
-        "annual_rate_percent": -28.96,
+        "annual_rate_percent": -29.06,
         "start_quarter": "2021Q4",
-        "start_price_mean": 58.73,
+        "start_price_mean": 58.23,
         "end_quarter": "2026Q4",
-        "end_price_mean": 11.32
+        "end_price_mean": 11.23
     },
     "PHR": {
         "annual_rate_percent": -0.53,
@@ -574,11 +574,11 @@
         "end_price_mean": 32.02
     },
     "PVT": {
-        "annual_rate_percent": 8.68,
+        "annual_rate_percent": 8.17,
         "start_quarter": "2021Q4",
-        "start_price_mean": 14.46,
+        "start_price_mean": 14.53,
         "end_quarter": "2026Q4",
-        "end_price_mean": 21.59
+        "end_price_mean": 21.17
     },
     "REE": {
         "annual_rate_percent": 7.94,
@@ -805,11 +805,11 @@
         "end_price_mean": 13.75
     },
     "VNM": {
-        "annual_rate_percent": -2.78,
+        "annual_rate_percent": -2.73,
         "start_quarter": "2021Q4",
-        "start_price_mean": 62.38,
+        "start_price_mean": 62.22,
         "end_quarter": "2026Q4",
-        "end_price_mean": 54.47
+        "end_price_mean": 54.5
     },
     "VOS": {
         "annual_rate_percent": -8.0,
