@@ -27,7 +27,7 @@
         "annual_rate_percent": -0.65
     },
     "BSR": {
-        "annual_rate_percent": 15.98
+        "annual_rate_percent": 15.92
     },
     "BVH": {
         "annual_rate_percent": 5.91
@@ -63,7 +63,7 @@
         "annual_rate_percent": -7.69
     },
     "DCM": {
-        "annual_rate_percent": 3.09
+        "annual_rate_percent": 3.07
     },
     "DGW": {
         "annual_rate_percent": -3.04
@@ -99,13 +99,13 @@
         "annual_rate_percent": 4.15
     },
     "FRT": {
-        "annual_rate_percent": 30.74
+        "annual_rate_percent": 30.46
     },
     "FTS": {
         "annual_rate_percent": -5.11
     },
     "GAS": {
-        "annual_rate_percent": 3.63
+        "annual_rate_percent": 3.67
     },
     "GEE": {
         "annual_rate_percent": 37.39
@@ -114,7 +114,7 @@
         "annual_rate_percent": -2.21
     },
     "GMD": {
-        "annual_rate_percent": 18.39
+        "annual_rate_percent": 18.51
     },
     "GVR": {
         "annual_rate_percent": -3.1
@@ -138,7 +138,7 @@
         "annual_rate_percent": -13.23
     },
     "HPG": {
-        "annual_rate_percent": -2.78
+        "annual_rate_percent": -2.76
     },
     "HSG": {
         "annual_rate_percent": -13.62
@@ -183,7 +183,7 @@
         "annual_rate_percent": 22.28
     },
     "MSB": {
-        "annual_rate_percent": 7.31
+        "annual_rate_percent": 7.25
     },
     "MSH": {
         "annual_rate_percent": 3.73
@@ -225,7 +225,7 @@
         "annual_rate_percent": -3.5
     },
     "PDR": {
-        "annual_rate_percent": -29.1
+        "annual_rate_percent": -29.15
     },
     "PHR": {
         "annual_rate_percent": -0.53
@@ -246,7 +246,7 @@
         "annual_rate_percent": 10.66
     },
     "PVT": {
-        "annual_rate_percent": 8.15
+        "annual_rate_percent": 8.17
     },
     "REE": {
         "annual_rate_percent": 7.94
@@ -345,7 +345,7 @@
         "annual_rate_percent": -12.02
     },
     "VNM": {
-        "annual_rate_percent": -2.72
+        "annual_rate_percent": -2.74
     },
     "VOS": {
         "annual_rate_percent": -8.0

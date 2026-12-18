@@ -63,11 +63,11 @@
         "end_price_mean": 26.54
     },
     "BSR": {
-        "annual_rate_percent": 15.98,
+        "annual_rate_percent": 15.92,
         "start_quarter": "2021Q4",
-        "start_price_mean": 12.87,
+        "start_price_mean": 12.88,
         "end_quarter": "2026Q4",
-        "end_price_mean": 26.17
+        "end_price_mean": 26.1
     },
     "BVH": {
         "annual_rate_percent": 5.91,
@@ -147,11 +147,11 @@
         "end_price_mean": 15.88
     },
     "DCM": {
-        "annual_rate_percent": 3.09,
+        "annual_rate_percent": 3.07,
         "start_quarter": "2021Q4",
-        "start_price_mean": 27.45,
+        "start_price_mean": 27.43,
         "end_quarter": "2026Q4",
-        "end_price_mean": 31.76
+        "end_price_mean": 31.7
     },
     "DGW": {
         "annual_rate_percent": -3.04,
@@ -231,11 +231,11 @@
         "end_price_mean": 52.62
     },
     "FRT": {
-        "annual_rate_percent": 30.74,
+        "annual_rate_percent": 30.46,
         "start_quarter": "2021Q4",
-        "start_price_mean": 41.0,
+        "start_price_mean": 41.54,
         "end_quarter": "2026Q4",
-        "end_price_mean": 147.98
+        "end_price_mean": 148.05
     },
     "FTS": {
         "annual_rate_percent": -5.11,
@@ -245,11 +245,11 @@
         "end_price_mean": 18.53
     },
     "GAS": {
-        "annual_rate_percent": 3.63,
+        "annual_rate_percent": 3.67,
         "start_quarter": "2021Q4",
-        "start_price_mean": 62.8,
+        "start_price_mean": 62.63,
         "end_quarter": "2026Q4",
-        "end_price_mean": 74.49
+        "end_price_mean": 74.42
     },
     "GEE": {
         "annual_rate_percent": 37.39,
@@ -266,11 +266,11 @@
         "end_price_mean": 21.59
     },
     "GMD": {
-        "annual_rate_percent": 18.39,
+        "annual_rate_percent": 18.51,
         "start_quarter": "2021Q4",
-        "start_price_mean": 23.12,
+        "start_price_mean": 23.01,
         "end_quarter": "2026Q4",
-        "end_price_mean": 51.89
+        "end_price_mean": 51.83
     },
     "GVR": {
         "annual_rate_percent": -3.1,
@@ -322,11 +322,11 @@
         "end_price_mean": 9.27
     },
     "HPG": {
-        "annual_rate_percent": -2.78,
+        "annual_rate_percent": -2.76,
         "start_quarter": "2021Q4",
-        "start_price_mean": 23.51,
+        "start_price_mean": 23.48,
         "end_quarter": "2026Q4",
-        "end_price_mean": 20.55
+        "end_price_mean": 20.53
     },
     "HSG": {
         "annual_rate_percent": -13.62,
@@ -427,9 +427,9 @@
         "end_price_mean": 135.19
     },
     "MSB": {
-        "annual_rate_percent": 7.31,
+        "annual_rate_percent": 7.25,
         "start_quarter": "2021Q4",
-        "start_price_mean": 11.17,
+        "start_price_mean": 11.22,
         "end_quarter": "2026Q4",
         "end_price_mean": 15.67
     },
@@ -525,11 +525,11 @@
         "end_price_mean": 16.49
     },
     "PDR": {
-        "annual_rate_percent": -29.1,
+        "annual_rate_percent": -29.15,
         "start_quarter": "2021Q4",
-        "start_price_mean": 58.12,
+        "start_price_mean": 58.07,
         "end_quarter": "2026Q4",
-        "end_price_mean": 11.2
+        "end_price_mean": 11.18
     },
     "PHR": {
         "annual_rate_percent": -0.53,
@@ -574,11 +574,11 @@
         "end_price_mean": 32.02
     },
     "PVT": {
-        "annual_rate_percent": 8.15,
+        "annual_rate_percent": 8.17,
         "start_quarter": "2021Q4",
-        "start_price_mean": 14.47,
+        "start_price_mean": 14.45,
         "end_quarter": "2026Q4",
-        "end_price_mean": 21.06
+        "end_price_mean": 21.03
     },
     "REE": {
         "annual_rate_percent": 7.94,
@@ -805,11 +805,11 @@
         "end_price_mean": 13.75
     },
     "VNM": {
-        "annual_rate_percent": -2.72,
+        "annual_rate_percent": -2.74,
         "start_quarter": "2021Q4",
         "start_price_mean": 62.12,
         "end_quarter": "2026Q4",
-        "end_price_mean": 54.44
+        "end_price_mean": 54.39
     },
     "VOS": {
         "annual_rate_percent": -8.0,
