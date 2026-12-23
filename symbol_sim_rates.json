@@ -1,9 +1,9 @@
 {
     "ACB": {
-        "annual_rate_percent": 8.92
+        "annual_rate_percent": 8.83
     },
     "ANV": {
-        "annual_rate_percent": 3.41
+        "annual_rate_percent": 3.6
     },
     "APH": {
         "annual_rate_percent": -26.25
@@ -15,25 +15,25 @@
         "annual_rate_percent": 19.54
     },
     "BCM": {
-        "annual_rate_percent": -10.6
+        "annual_rate_percent": -10.56
     },
     "BID": {
-        "annual_rate_percent": 5.71
+        "annual_rate_percent": 5.53
     },
     "BMP": {
-        "annual_rate_percent": 31.48
+        "annual_rate_percent": 31.57
     },
     "BSI": {
-        "annual_rate_percent": -0.01
+        "annual_rate_percent": 0.07
     },
     "BSR": {
-        "annual_rate_percent": 15.51
+        "annual_rate_percent": 15.26
     },
     "BVH": {
-        "annual_rate_percent": 5.72
+        "annual_rate_percent": 5.69
     },
     "BWE": {
-        "annual_rate_percent": 4.22
+        "annual_rate_percent": 4.28
     },
     "CEO": {
         "annual_rate_percent": -16.79
@@ -48,25 +48,25 @@
         "annual_rate_percent": -7.62
     },
     "CTD": {
-        "annual_rate_percent": -0.1
+        "annual_rate_percent": -0.42
     },
     "CTG": {
-        "annual_rate_percent": 8.92
+        "annual_rate_percent": 8.75
     },
     "CTR": {
         "annual_rate_percent": 3.16
     },
     "CTS": {
-        "annual_rate_percent": 5.9
+        "annual_rate_percent": 5.83
     },
     "DBC": {
-        "annual_rate_percent": -7.21
+        "annual_rate_percent": -7.23
     },
     "DCM": {
-        "annual_rate_percent": 3.16
+        "annual_rate_percent": 3.23
     },
     "DGW": {
-        "annual_rate_percent": -3.32
+        "annual_rate_percent": -3.45
     },
     "DHC": {
         "annual_rate_percent": -3.45
@@ -75,10 +75,10 @@
         "annual_rate_percent": 1.54
     },
     "DIG": {
-        "annual_rate_percent": -32.74
+        "annual_rate_percent": -32.76
     },
     "DPM": {
-        "annual_rate_percent": 0.08
+        "annual_rate_percent": 0.13
     },
     "DRC": {
         "annual_rate_percent": -14.47
@@ -87,61 +87,61 @@
         "annual_rate_percent": -5.67
     },
     "DXG": {
-        "annual_rate_percent": -16.22
+        "annual_rate_percent": -16.16
     },
     "EIB": {
-        "annual_rate_percent": -5.58
+        "annual_rate_percent": -6.05
     },
     "EVF": {
         "annual_rate_percent": -4.84
     },
     "FPT": {
-        "annual_rate_percent": 4.06
+        "annual_rate_percent": 4.07
     },
     "FRT": {
-        "annual_rate_percent": 29.91
+        "annual_rate_percent": 29.54
     },
     "FTS": {
-        "annual_rate_percent": -4.59
+        "annual_rate_percent": -4.6
     },
     "GAS": {
-        "annual_rate_percent": 3.59
+        "annual_rate_percent": 3.55
     },
     "GEE": {
         "annual_rate_percent": 37.01
     },
     "GEX": {
-        "annual_rate_percent": -2.24
+        "annual_rate_percent": -2.37
     },
     "GMD": {
-        "annual_rate_percent": 18.61
+        "annual_rate_percent": 18.68
     },
     "GVR": {
-        "annual_rate_percent": -3.45
+        "annual_rate_percent": -3.41
     },
     "HAG": {
-        "annual_rate_percent": -0.26
+        "annual_rate_percent": -0.2
     },
     "HAH": {
         "annual_rate_percent": 19.41
     },
     "HCM": {
-        "annual_rate_percent": 4.68
+        "annual_rate_percent": 4.71
     },
     "HDB": {
-        "annual_rate_percent": 19.8
+        "annual_rate_percent": 19.61
     },
     "HDG": {
-        "annual_rate_percent": -13.71
+        "annual_rate_percent": -13.7
     },
     "HHV": {
-        "annual_rate_percent": -13.78
+        "annual_rate_percent": -13.91
     },
     "HPG": {
-        "annual_rate_percent": -2.74
+        "annual_rate_percent": -2.81
     },
     "HSG": {
-        "annual_rate_percent": -13.88
+        "annual_rate_percent": -14.02
     },
     "HT1": {
         "annual_rate_percent": -9.29
@@ -156,13 +156,13 @@
         "annual_rate_percent": 3.52
     },
     "KBC": {
-        "annual_rate_percent": -10.77
+        "annual_rate_percent": -10.8
     },
     "KDC": {
-        "annual_rate_percent": -0.19
+        "annual_rate_percent": -0.17
     },
     "KDH": {
-        "annual_rate_percent": -15.93
+        "annual_rate_percent": -15.99
     },
     "KOS": {
         "annual_rate_percent": -32.57
@@ -171,10 +171,10 @@
         "annual_rate_percent": -29.99
     },
     "LPB": {
-        "annual_rate_percent": 31.14
+        "annual_rate_percent": 30.98
     },
     "MBB": {
-        "annual_rate_percent": 13.84
+        "annual_rate_percent": 13.76
     },
     "MBS": {
         "annual_rate_percent": 0.33
@@ -183,28 +183,28 @@
         "annual_rate_percent": 21.92
     },
     "MSB": {
-        "annual_rate_percent": 7.08
+        "annual_rate_percent": 6.99
     },
     "MSH": {
         "annual_rate_percent": 3.73
     },
     "MSN": {
-        "annual_rate_percent": -13.63
+        "annual_rate_percent": -13.68
     },
     "MWG": {
-        "annual_rate_percent": 2.92
+        "annual_rate_percent": 2.9
     },
     "NAB": {
         "annual_rate_percent": 15.2
     },
     "NKG": {
-        "annual_rate_percent": -12.68
+        "annual_rate_percent": -12.75
     },
     "NLG": {
-        "annual_rate_percent": -17.08
+        "annual_rate_percent": -17.09
     },
     "NT2": {
-        "annual_rate_percent": 3.14
+        "annual_rate_percent": 3.19
     },
     "NTC": {
         "annual_rate_percent": -3.79
@@ -213,43 +213,43 @@
         "annual_rate_percent": -35.14
     },
     "OCB": {
-        "annual_rate_percent": -1.31
+        "annual_rate_percent": -1.37
     },
     "ORS": {
         "annual_rate_percent": -8.86
     },
     "PAN": {
-        "annual_rate_percent": -9.67
+        "annual_rate_percent": -9.62
     },
     "PC1": {
-        "annual_rate_percent": -3.39
+        "annual_rate_percent": -3.36
     },
     "PDR": {
-        "annual_rate_percent": -29.2
+        "annual_rate_percent": -29.24
     },
     "PHR": {
-        "annual_rate_percent": -1.38
+        "annual_rate_percent": -1.4
     },
     "PLX": {
-        "annual_rate_percent": -6.6
+        "annual_rate_percent": -6.7
     },
     "PNJ": {
-        "annual_rate_percent": -19.21
+        "annual_rate_percent": -19.27
     },
     "POW": {
-        "annual_rate_percent": -3.27
+        "annual_rate_percent": -3.13
     },
     "PVD": {
-        "annual_rate_percent": 6.07
+        "annual_rate_percent": 5.76
     },
     "PVS": {
         "annual_rate_percent": 10.66
     },
     "PVT": {
-        "annual_rate_percent": 8.0
+        "annual_rate_percent": 7.84
     },
     "REE": {
-        "annual_rate_percent": 7.34
+        "annual_rate_percent": 7.25
     },
     "SAB": {
         "annual_rate_percent": -4.66
@@ -258,25 +258,25 @@
         "annual_rate_percent": 12.8
     },
     "SBT": {
-        "annual_rate_percent": 3.56
+        "annual_rate_percent": 3.43
     },
     "SHB": {
-        "annual_rate_percent": -1.64
+        "annual_rate_percent": -1.72
     },
     "SIP": {
         "annual_rate_percent": 0.67
     },
     "SJS": {
-        "annual_rate_percent": 10.19
+        "annual_rate_percent": 10.07
     },
     "SSB": {
-        "annual_rate_percent": -5.43
+        "annual_rate_percent": -5.7
     },
     "SSI": {
-        "annual_rate_percent": -4.55
+        "annual_rate_percent": -4.52
     },
     "STB": {
-        "annual_rate_percent": 19.54
+        "annual_rate_percent": 19.36
     },
     "SZC": {
         "annual_rate_percent": -13.02
@@ -285,13 +285,13 @@
         "annual_rate_percent": 21.65
     },
     "TCB": {
-        "annual_rate_percent": 7.59
+        "annual_rate_percent": 7.55
     },
     "TCD": {
         "annual_rate_percent": -45.54
     },
     "TCH": {
-        "annual_rate_percent": -5.64
+        "annual_rate_percent": -5.68
     },
     "TCX": {
         "annual_rate_percent": -12.66
@@ -303,16 +303,16 @@
         "annual_rate_percent": 13.81
     },
     "TPB": {
-        "annual_rate_percent": -4.9
+        "annual_rate_percent": -5.05
     },
     "VCB": {
-        "annual_rate_percent": 3.97
+        "annual_rate_percent": 3.86
     },
     "VCG": {
-        "annual_rate_percent": -14.02
+        "annual_rate_percent": -14.19
     },
     "VCI": {
-        "annual_rate_percent": -8.81
+        "annual_rate_percent": -8.8
     },
     "VCK": {
         "annual_rate_percent": -19.34
@@ -324,40 +324,40 @@
         "annual_rate_percent": -0.21
     },
     "VHC": {
-        "annual_rate_percent": 1.19
+        "annual_rate_percent": 1.2
     },
     "VHM": {
         "annual_rate_percent": 9.89
     },
     "VIB": {
-        "annual_rate_percent": -2.0
+        "annual_rate_percent": -2.05
     },
     "VIC": {
-        "annual_rate_percent": 39.26
+        "annual_rate_percent": 39.41
     },
     "VIX": {
-        "annual_rate_percent": 1.33
+        "annual_rate_percent": 1.29
     },
     "VJC": {
-        "annual_rate_percent": 7.03
+        "annual_rate_percent": 6.98
     },
     "VND": {
         "annual_rate_percent": -12.36
     },
     "VNM": {
-        "annual_rate_percent": -2.75
+        "annual_rate_percent": -2.76
     },
     "VOS": {
         "annual_rate_percent": -8.0
     },
     "VPB": {
-        "annual_rate_percent": 7.1
+        "annual_rate_percent": 6.98
     },
     "VPG": {
         "annual_rate_percent": -50.0
     },
     "VPI": {
-        "annual_rate_percent": 11.08
+        "annual_rate_percent": 11.16
     },
     "VPL": {
         "annual_rate_percent": -1.51
@@ -366,7 +366,7 @@
         "annual_rate_percent": -35.35
     },
     "VRE": {
-        "annual_rate_percent": -4.8
+        "annual_rate_percent": -4.75
     },
     "VSC": {
         "annual_rate_percent": -5.81
