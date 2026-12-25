@@ -28,9 +28,9 @@
         "end_price_mean": 4.67
     },
     "BAF": {
-        "annual_rate_percent": 19.51,
+        "annual_rate_percent": 19.5,
         "start_quarter": "2021Q4",
-        "start_price_mean": 12.97,
+        "start_price_mean": 13.0,
         "end_quarter": "2026Q4",
         "end_price_mean": 30.36
     },
@@ -98,11 +98,11 @@
         "end_price_mean": 12.62
     },
     "CMG": {
-        "annual_rate_percent": -5.64,
+        "annual_rate_percent": -5.76,
         "start_quarter": "2021Q4",
-        "start_price_mean": 25.41,
+        "start_price_mean": 25.57,
         "end_quarter": "2026Q4",
-        "end_price_mean": 19.26
+        "end_price_mean": 19.27
     },
     "CSM": {
         "annual_rate_percent": -7.62,
@@ -126,11 +126,11 @@
         "end_price_mean": 30.11
     },
     "CTR": {
-        "annual_rate_percent": 3.03,
+        "annual_rate_percent": 2.63,
         "start_quarter": "2021Q4",
-        "start_price_mean": 55.13,
+        "start_price_mean": 55.91,
         "end_quarter": "2026Q4",
-        "end_price_mean": 63.57
+        "end_price_mean": 63.26
     },
     "CTS": {
         "annual_rate_percent": 5.2,
@@ -217,11 +217,11 @@
         "end_price_mean": 15.85
     },
     "EVF": {
-        "annual_rate_percent": -4.8,
+        "annual_rate_percent": -4.93,
         "start_quarter": "2021Q4",
-        "start_price_mean": 14.25,
+        "start_price_mean": 14.3,
         "end_quarter": "2026Q4",
-        "end_price_mean": 11.27
+        "end_price_mean": 11.24
     },
     "FPT": {
         "annual_rate_percent": 3.98,
@@ -252,11 +252,11 @@
         "end_price_mean": 74.01
     },
     "GEE": {
-        "annual_rate_percent": 37.0,
+        "annual_rate_percent": 36.99,
         "start_quarter": "2022Q1",
         "start_price_mean": 15.24,
         "end_quarter": "2026Q4",
-        "end_price_mean": 64.16
+        "end_price_mean": 64.14
     },
     "GEX": {
         "annual_rate_percent": -2.99,
@@ -686,11 +686,11 @@
         "end_price_mean": 12.04
     },
     "TCX": {
-        "annual_rate_percent": -12.81,
+        "annual_rate_percent": -13.3,
         "start_quarter": "2025Q4",
         "start_price_mean": 31.48,
         "end_quarter": "2026Q4",
-        "end_price_mean": 27.66
+        "end_price_mean": 27.51
     },
     "TID": {
         "annual_rate_percent": -17.91,
@@ -798,11 +798,11 @@
         "end_price_mean": 133.31
     },
     "VND": {
-        "annual_rate_percent": -12.29,
+        "annual_rate_percent": -12.46,
         "start_quarter": "2021Q4",
-        "start_price_mean": 25.5,
+        "start_price_mean": 25.6,
         "end_quarter": "2026Q4",
-        "end_price_mean": 13.63
+        "end_price_mean": 13.58
     },
     "VNM": {
         "annual_rate_percent": -2.8,
@@ -847,25 +847,25 @@
         "end_price_mean": 90.13
     },
     "VPX": {
-        "annual_rate_percent": -35.8,
+        "annual_rate_percent": -36.74,
         "start_quarter": "2025Q4",
         "start_price_mean": 28.98,
         "end_quarter": "2026Q4",
-        "end_price_mean": 20.28
+        "end_price_mean": 20.04
     },
     "VRE": {
-        "annual_rate_percent": -4.75,
+        "annual_rate_percent": -4.71,
         "start_quarter": "2021Q4",
-        "start_price_mean": 29.73,
+        "start_price_mean": 29.6,
         "end_quarter": "2026Q4",
-        "end_price_mean": 23.57
+        "end_price_mean": 23.52
     },
     "VSC": {
-        "annual_rate_percent": -5.91,
+        "annual_rate_percent": -6.03,
         "start_quarter": "2021Q4",
-        "start_price_mean": 17.28,
+        "start_price_mean": 17.26,
         "end_quarter": "2026Q4",
-        "end_price_mean": 12.92
+        "end_price_mean": 12.83
     },
     "VTO": {
         "annual_rate_percent": 5.28,
